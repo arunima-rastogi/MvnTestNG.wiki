@@ -5,13 +5,9 @@ Use the "properties-maven-plugin" to write specific pom properties to a file at 
 Step 1:  Define properties in pom.xml
 ======================================
 
-
      <properties>
-
           <name>${project.name}</name>   
-      
           <version>${project.version}</version>
-
           <foo>bar</foo>
      </properties>
 
