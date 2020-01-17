@@ -6,9 +6,13 @@ Step 1:  Define properties in pom.xml
 ======================================
 
 <properties>
-     <name>${project.name}</name>         
+
+     <name>${project.name}</name>   
+      
      <version>${project.version}</version>
+
      <foo>bar</foo>
+
 </properties>
 
 Here we have defined three properties "name", "version" and "foo"
